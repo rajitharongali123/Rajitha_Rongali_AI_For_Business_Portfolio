@@ -101,3 +101,5 @@ Completing these seven projects in CIS 5523 – Applied AI Solutions for Busines
 These assignments helped me improve my Python programming, data analysis, problem-solving, and machine learning skills. I also developed a better understanding of how to prepare data, build models, evaluate results, and interpret findings.
 
 Overall, this course has strengthened my technical foundation and increased my confidence in working with AI and machine learning applications. I look forward to continuing to develop these skills and applying what I have learned to future academic projects and real-world business challenges.
+
+**Thank you for taking the time to review my AI learning portfolio!**
